@@ -7,4 +7,4 @@ Some things to note before starting:
 
 Great, now let's get started and tinker.
 
-[Next page](https://github.com/JustAnEric/CarWare/wiki/GettingStarted)
+[Next page](https://github.com/JustAnEric/CarWare/wiki/Getting-Started)
